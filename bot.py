@@ -1,8 +1,9 @@
 import requests
+import telebot
 
 # ------------------ Settings ------------------
 BOT_TOKEN = "8253358896:AAHdIAODdQRCRKEDi2dXCa_CfrwysB5aY9A"
-bot = telebot.TeleBot(BOT_TOKEN)
+bot = telebot.TeleBot(BOT_TOKEN)  # ✅ هذا هو الصحيح
 
 # Allowed groups
 ALLOWED_GROUP_ID = [-1002766586918]
